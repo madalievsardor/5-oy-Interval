@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body class="flex items-center justify-center h-screen">
+    <div
+        class="max-w-[70%] w-full bg-transparent shadow-xl shadow-blue-500 rounded-lg flex items-center justify-between px-7 py-10">
+        <div>
+            <button class="text-error cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="size-8">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M14.25 9v6m-4.5 0V9M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                </svg>
+            </button>
+        </div>
+        <div>
+            <p id="time" class="text-5xl font-medium text-shadow-md text-shadow-blue-500">17:28:23</p>
+        </div>
+        <div class="text-shadow-md text-shadow-blue-500">
+            <p class="yil font-bold">2026</p>
+            <p class="oy font-bold">Yanvar</p>
+            <p>
+                <span class="day font-bold">28</span>,
+                <span class="kun font-bold">Yakshanba</span>
+            </p>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
